@@ -41,20 +41,37 @@ void midpoint_value() {
     (void)mid;
 }
 
+void swap_values() {
+    int a = 5, b = 11;
+    int tmp = a;
+    a = b;
+    b = tmp;
+    (void)a;
+    (void)b;
+}
+
+void fibonacci_step() {
+    int f0 = 0, f1 = 1;
+    for (int i = 0; i < 10; ++i) {
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)f1;
+}
+
 extern "C" int hidden_prism();
-extern "C" void mellow_orbit();
-extern "C" void misty_fjord();
-extern "C" void misty_harbor();
-extern "C" void cedar_bridge();
+extern "C" void eager_compass();
+extern "C" void frost_bridge();
 
 int main() {
     vector_reverse();
     sort_small();
     reverse_digits();
     midpoint_value();
-    mellow_orbit();
-    misty_fjord();
-    misty_harbor();
-    cedar_bridge();
+    swap_values();
+    fibonacci_step();
+    eager_compass();
+    frost_bridge();
     return hidden_prism();
 }
